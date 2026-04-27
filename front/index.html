@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="profil-publique/profil.css">
+
+  <link rel="shortcut icon" href="assets/LogoJointInWhite.png" type="image/x-icon">
+  <title>JointIn - Profil publique</title> <!--A changer peut etre-->
+</head>
+
+<body>
+
+  <header>
+    <img src="assets/LogoJointInBlue.png" alt="logo" class="logo">
+
+    <div class="btn-align">
+      <a href="admin/admin.html" class="btn-forme btn-main" id="admin-btn">Admin</a>
+    </div>
+
+    <div class="menue" id="menue">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ======== BIG CARTE =============================== -->
+    <section class="big-card" id="cardPreview">
+
+      <div class="alignPreview">
+
+        <!-- Section profil -->
+        <div class="profile" id="profilPreview">
+
+          <div class="profile-avatar" id="pfpPreview">
+            <img id="profile-avatar" src="./assets/avatar.jpg" alt="Photo de profil">
+          </div>
+
+          <h1 class="profile-name" id="profile-name">@Mikeyy1316</h1>
+
+          <p class="profile-bio" id="profile-bio"></p>
+        </div>
+
+        <!-- Section liens -->
+        <div class="links-container" id="links-container">
+
+          <!-- <div class="link-card link-style-solide">
+                        <div class="left">
+                            <img src="assets/LogoJointInBlue.png" alt="test">
+                        </div>
+                        <div class="middle">
+                            <a href="https://example.com" target="_blank" rel="noopener noreferrer">
+                                Portfolio
+                            </a>
+                        </div>
+                        <div class="right">
+                            
+                        </div>
+                    </div>
+                    
+
+                    <div class="link-card link-style-solide">
+                        <div class="left">
+                            <img src="assets/LogoJointInBlue.png" alt="test">
+                        </div>
+                        <div class="middle">
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+                                Github
+                            </a>
+                        </div>
+                        <div class="right">
+                            
+                        </div>
+                    </div>
+                    
+
+                    <div class="link-card link-style-solide">
+                        <div class="left">
+                            <img src="assets/LogoJointInBlue.png" alt="test">
+                        </div>
+                        <div class="middle">
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+                                LinkedIn
+                            </a>
+                        </div>
+                        <div class="right">
+                            
+                        </div>
+                    </div>
+                    
+
+                    <div class="link-card link-style-solide">
+                        <div class="left">
+                            <img src="assets/LogoJointInBlue.png" alt="test">
+                        </div>
+                        <div class="middle">
+                            <a href="https://blog.com" target="_blank" rel="noopener noreferrer">
+                                Personnal Blog
+                            </a>
+                        </div>
+                        <div class="right">
+                            
+                        </div>
+                    </div> -->
+
+
+        </div>
+
+      </div>
+
+      <div class="footer" id="footer">
+        <p>- Made with <a href="#" id="stillFooter">JointIn</a> -</p>
+      </div>
+
+    </section>
+
+    <!-- ======================================================= -->
+
+
+    <div id="error-state" hidden style="text-align:center;padding:40px">
+      <p>⚠️ Impossible de charger le profil. Veuillez réessayer plus tard.</p>
+      <button onclick="loadProfile()" style="margin-top:12px;padding:8px 20px;cursor:pointer"> Réessayer </button>
+    </div>
+
+
+    <div id="menuSectionPublic" class="menuPublic">
+      <div class="copyLink">
+          <p>Link : <span id="menuCopyLink">xxx/xxxxxx.xx</span><i class="fa-regular fa-copy"></i></p>
+      </div>
+      <div class="menuContent">
+          <a href="admin/admin.html" class="cardMenu"><div class="cardMenuStyle">
+              <p>Admin</p>
+              <i class="fa-solid fa-angle-right"></i>
+          </div></a>
+      </div>
+    </div>
+
+  </main>
+
+
+  <script src="./js/profile.js"></script>
+  <script src="https://kit.fontawesome.com/c7036cb919.js" crossorigin="anonymous"></script>
+</body>
+
+</html>

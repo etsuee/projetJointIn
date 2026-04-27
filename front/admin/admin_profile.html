@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="admin_profile.css">
+
+    <link rel="shortcut icon" href="../assets/LogoJointInWhite.png" type="image/x-icon">
+    <!-- ne pas oublier le favicon -->
+    <title>JointIn - Profil admin</title> <!-- a changer -->
+</head>
+<body>
+    <header>
+        <img src="../assets/LogoJointInWhite.png" alt="logo" class="logo">
+
+        <div class="btn-align">
+            <a href="../index.html" class="btn-forme btn-main" id="public-btn">Page Publique</a>
+            <a href="../presentation-page/presentation.html" class="btn-forme btn-second" id="logout-btn">Log-out</a>
+        </div>
+
+        <div class="menue" id="menu">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <main>
+
+        <div class="alignwcard">
+         <div class="alignleftpart">
+
+        <nav class="navBar">
+
+            <div class="nav-left">
+                <a href="admin.html" class="grey">Liens</a>
+                <a href="../admin-design/customize.html" class="grey">Design</a>
+                <a href="">Profil</a>
+            </div>
+
+            <div class="nav-right" id="nav-right">
+                <p>Link : <span id="myLinkCopy">xxx/xxxxxx.xx</span></p>
+                <a href="" class="h"><i class="fa-regular fa-copy"></i></a>
+            </div>
+
+        </nav>
+        
+        <section id="profil">
+
+            
+        <!-- ================================ Suite du code =================================== -->
+
+            <div class="cardProfil">
+                <!-- Image a changer -->
+                <img src="https://i.pinimg.com/736x/4a/3b/c5/4a3bc5e3332173e49e7ebe0ee35eddbf.jpg" alt="photo de profil">
+
+                <div class="profileContent">
+                    <div class="nomProfil">
+                        <p>Nom : Mikeii1316</p>
+                    </div>
+
+                    <div class="bioProfil">
+                        <p>Bio : Jeune entrepreneur - Voici mes réseaux où vous pouvez me 
+                        suivre et les liens de mes projets accomplis</p>
+                    </div>
+                    <div class="edit">
+                        <button id="modifyProfil">
+                            <i class="fa-solid fa-pen"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================== Modify profil =========================== -->
+
+        <section id="modify-profil">
+
+            <div class="card-modify-profil">
+                <!-- Image a changer -->
+                 <div class="cmp-top">
+                    <div class="image-modify">
+                        <img src="https://i.pinimg.com/736x/4a/3b/c5/4a3bc5e3332173e49e7ebe0ee35eddbf.jpg" alt="photo de profil">
+                        
+                        <label for="pfp" class="plus"><i class="fa-solid fa-plus"></i></label>
+                        <input type="file" name="pfp" id="pfp" accept="image/png, image/jpeg">
+                    </div>
+
+                    <div class="save-discard-btns">
+                        <a href="#" class="btn-discard small-btn">Annuler</a>
+                        <a href="#" class="btn-main small-btn save">Sauvegarder</a>
+                    </div>
+                 </div>
+
+                <form action="" method="get" class="cmp-bottom">
+                    
+                    <input type="text" name="name" id="name" placeholder="Nom">
+
+                    <textarea name="bio" id="bio" placeholder="Bio"></textarea>
+
+                </form>
+
+            </div>            
+
+        </section>
+
+        <!-- ============================================================== -->
+
+        </div>
+        <!-- ========== Preview card ================================ -->
+        <aside id="backgroundColor">
+            <div id="cardPreview" class="cardPreview">
+
+                <div class="alignPreview">
+                    
+                    <div id="profilPreview" class="profilPreview">
+                        <div id="pfpPreview" class="pfpPreview">
+                            <img src="../assets/Avatar_defaut.png" alt="profil picture">
+                        </div>
+                        <h1 id="usernamePreview">User</h1>
+                        <p id="bioPreview">Jeune entrepreneur - Voici mes réseaux où vous pouvez me suivre et les liens de mes projets accomplis</p>
+                    </div>
+    
+                    <div id="linkContainerPreview" class="linkContainerPreview">
+                        <!-- links that will be add with js -->
+                        <div class="linkPreview">
+                            <div id="leftPreview" class="leftPreview"> <img src="../assets/LogoJointInBlue.png" alt=""> </div>
+                            <div id="middlePreview" class="middlePreview"> <a href="" class="myLinkPreview">Youtube</a> </div>
+                            <div id="rightPreview" class="rightPreview"></div>
+                        </div>
+    
+                    </div>
+
+                </div>
+
+                <div class="footer" id="footer"><p>- Made with <a href="#" id="stillFooter">JointIn</a> -</p></div>
+
+            </div>
+        </aside>
+        <!-- ============================================================== -->
+
+        </div>
+
+        <!-- ========= MENU SECTION ==================================================================== -->
+
+        <section id="menuSection" class="menuSection">
+            <div class="copyLink">
+                <p>Link : <span id="menuCopyLink">xxx/xxxxxx.xx</span><i class="fa-regular fa-copy"></i></p>
+            </div>
+            <div class="menuContent">
+                <div class="cardMenuStyle" id="showsPreview">
+                    <p>Aperçu</p>
+                    <i class="fa-solid fa-angle-right"></i>
+                </div>
+                <a href="../index.html" class="cardMenu"><div class="cardMenuStyle">
+                    <p>Page Publique</p>
+                    <i class="fa-solid fa-angle-right"></i>
+                </div></a>
+                <a href="../presentation-page/presentation.html" class="cardMenu"><div class="cardMenuStyle">
+                    <p>Log-out</p>
+                    <i class="fa-solid fa-angle-right"></i>
+                </div></a>
+            </div>
+        </section>
+
+        <!-- =========================================================================================== -->
+
+
+    </main>
+
+    <footer>
+      <p>- Made with <a href="#">JointIn</a> -</p>
+    </footer>
+
+
+    <script src="https://kit.fontawesome.com/c7036cb919.js" crossorigin="anonymous"></script>
+    <script src="../script.js"></script>
+    <script src="admin_profile.js"></script>
+</body>
+</html>
